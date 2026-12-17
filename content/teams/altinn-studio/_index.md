@@ -23,9 +23,9 @@ tags:
 {{< team/github-profile url="" name="Ronny Birkeli" role="Produkteier - strategisk, Fast, Leikanger" >}}
 {{< team/github-profile url="" name="Nina Kylstad" role="Produkteier - operativt, Fast, Oslo" >}}
 {{< team/github-profile url="" name="Hanne Lauritsen" role="Agil Coach, Fast,  Oslo" >}}
+{{< team/github-profile url="" name="Martin Othamar" role="Backend, Fast ,Oslo" >}}
 {{< team/github-profile url="" name="David Øvrelid" role="Frontend, Team-arkitekt, Konsulent, Oslo">}}{{< team/github-profile url="" name="Martin Othamar" role="Backend, Team-arkitekt, Konsulent ,Oslo" >}}{{< team/github-profile url="" name="Philip Johannes Bruvoll" role="Frontend, Team-arkitekt, Fast ,Oslo" >}}
 {{< team/github-profile url="" name="Anniken Kjos Bråthen" role="Design lead, Fast, Oslo">}}
-{{< team/github-profile url="" name="Gørild Døhl" role="Innholdsdesigner, Fast, Oslo">}}
 {{< /team/members >}}
 
 
