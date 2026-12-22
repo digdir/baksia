@@ -32,7 +32,6 @@ tags:
 {{< team/github-profile url="" name="Kenneth Helland" role="Redaktør for norge.no, Fast, Leikanger" >}}
 {{< team/github-profile url="" name="Alv Gullbrand Lia" role="Team arkitekt og Tech lead, Fast, Oslo" >}}
 {{< team/github-profile url="" name="Richard Rørmark" role="Utvikler, Konsulent, Oslo" >}}
-{{< team/github-profile url="" name="Tobias Barsnes" role="Frontend, Fast, Leikanger" >}}
 {{< /team/members >}}
 
 {{< team/products title="Produkter" >}}
